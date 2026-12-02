@@ -34,6 +34,11 @@
 .piranha-photo img, .headshot-photo img { aspect-ratio: auto; height: auto; }
 .piranha-photo figcaption, .headshot-photo figcaption { margin-top: 1rem; font-family: var(--font-display); font-style: italic; font-size: var(--text-sm); line-height: 1.45; color: var(--ink-soft); max-width: 30ch; }
 @media (max-width: 860px) { .piranha-photo, .headshot-photo { margin-top: 1.25rem; margin-bottom: .75rem; } }
+.story-link a { font-family: var(--font-display); font-style: italic; font-size: var(--text-lg); color: var(--red); text-decoration: none; border-bottom: 1px solid currentColor; }
+.story-link { margin-top: -.25rem; }
+#long-way { scroll-margin-top: 6.5rem; }
+/* Arriving from the story page (about.html#long-way): jump straight to the heading; smooth scrolling can cancel the jump on page load */
+html:has(:target) { scroll-behavior: auto; }
 </style>
 </head>
 <body>
@@ -81,7 +86,8 @@
       <figure class="about-photo arctic-photo"><img src="assets/nila-arctic-aviator-600.webp" srcset="assets/nila-arctic-aviator-600.webp 600w, assets/nila-arctic-aviator.webp 900w" sizes="(max-width: 860px) 260px, 340px" width="600" height="753" loading="lazy" decoding="async" alt="A young Nila Sagadevan in a parka, standing in the snow in front of the nose of a commercial transport aircraft in Alaska"><figcaption>An earlier professional life: commercial aviation in the Alaskan Arctic, 1976.</figcaption></figure>
     </div>
     <div class="about-body">
-      <p>After earning a degree in aeronautical engineering in Scotland and qualifying as a commercial pilot, Nila emigrated to the United States in 1972, determined to fulfill a boyhood dream of becoming an Arctic aviator. Shortly after he arrived in New York, an enterprising pickpocket relieved him of nearly all his money, leaving him with five dollars and a minor logistical problem: how to reach Alaska. His solution? Hitchhike across America to the West Coast and find passage north by sea. The sea had other plans. Four months of engineering luxury yachts in Marina del Rey by day and tending bar aboard them by night for extravagant tips bought him a Land Rover, which he drove solo from Rosarito, Mexico, to Fairbanks, Alaska.</p>
+      <p>After earning a degree in aeronautical engineering in Scotland and qualifying as a commercial pilot, Nila emigrated to the United States in 1972, determined to fulfill a boyhood dream of becoming an Arctic aviator. Shortly after he arrived in New York, an enterprising pickpocket relieved him of nearly all his money, leaving him with a minor logistical problem: how to reach Alaska. His solution? Hitchhike west, accept the kindness of strangers, and find passage north by sea. The sea had other plans. Four months of engineering luxury yachts in Marina del Rey by day and tending bar aboard them by night for extravagant tips bought him a Land Rover, which he drove solo from Rosarito, Mexico, to Fairbanks, Alaska.</p>
+      <p class="story-link"><a href="story.html">Read the story behind the philosophy&nbsp;&rarr;</a></p>
       <p>Alaska became home for the next fifteen years. He flew commercial transport aircraft in some of the world&rsquo;s most unforgiving weather, almost exclusively north of the Arctic Circle, where judgment, discipline, and calm under pressure were not merely desirable personality traits&#8288;&mdash;&#8288;they were survival skills.</p>
       <p>Then, discovering that Caterpillar mechanics on the North Slope earned far more than pilots, he did the only sensible thing: he became one. Within months, he was promoted to foreman, then to supervisor, and within three years to Director of Service for the largest earthmoving company on the Slope, responsible for some 1,500 pieces of heavy equipment. Another education in leadership and human performance, this time with considerably larger engines.</p>
     </div>
