@@ -54,6 +54,14 @@ html:has(:target) { scroll-behavior: auto; }
 .voice-player input[type=range] { flex: 1; min-width: 0; height: 2px; accent-color: var(--navy); cursor: pointer; }
 .voice-player .vp-time { flex: none; font-size: var(--text-xs); color: var(--ink-soft); font-variant-numeric: tabular-nums; min-width: 5.5em; text-align: right; }
 .voice-sample noscript audio { width: 100%; }
+/* "What's in a Name?" aside beneath "Trading Wings for Words" */
+.name-note { margin-top: clamp(1.75rem, 3vw, 2.25rem); padding-top: clamp(1.5rem, 2.5vw, 1.75rem); border-top: 1px solid var(--rule); }
+.name-note h3 { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: var(--text-lg); line-height: 1.3; color: var(--red); margin: 0 0 .6rem; }
+/* Narration film beneath the voice sample */
+.film-sample { margin-top: clamp(1.75rem, 3vw, 2.25rem); padding-top: clamp(1.5rem, 2.5vw, 1.75rem); border-top: 1px solid var(--rule); max-width: 34rem; }
+.film-sample h3 { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: var(--text-lg); line-height: 1.3; color: var(--red); margin: 0 0 .35rem; }
+.film-sample .voice-note { font-size: var(--text-sm); color: var(--ink-soft); margin: 0 0 1rem; }
+.film-sample video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; background: #000; border-radius: 2px; }
 /* Writing sample beneath "The Written Word", matching the voice sample above */
 .writing-sample { margin-top: clamp(1.75rem, 3vw, 2.25rem); padding-top: clamp(1.5rem, 2.5vw, 1.75rem); border-top: 1px solid var(--rule); max-width: 34rem; }
 .writing-sample h3 { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: var(--text-lg); line-height: 1.3; color: var(--red); margin: 0 0 .35rem; }
@@ -116,7 +124,7 @@ html:has(:target) { scroll-behavior: auto; }
       <p>After earning a degree in aeronautical engineering in Scotland and qualifying as a commercial pilot, Nila emigrated to the United States in 1972, determined to fulfill a boyhood dream of becoming an Arctic aviator. Shortly after he arrived in New York, an enterprising pickpocket relieved him of nearly all his money, leaving him with a minor logistical problem: how to reach Alaska. His solution? Hitchhike west, accept the kindness of strangers, and find passage north by sea. The sea had other plans. Four months of engineering luxury yachts in Marina del Rey by day and tending bar aboard them by night for extravagant tips bought him a Land Rover, which he drove solo from Rosarito, Mexico, to Fairbanks, Alaska.</p>
       <p class="story-link"><a href="story.html">Read the story behind the philosophy&nbsp;&rarr;</a></p>
       <p>Alaska became home for the next fifteen years. He flew commercial transport aircraft in some of the world&rsquo;s most unforgiving weather, almost exclusively north of the Arctic Circle, where judgment, discipline, and calm under pressure were not merely desirable personality traits&#8288;&mdash;&#8288;they were survival skills.</p>
-      <p>Then, discovering that Caterpillar mechanics on the North Slope earned far more than pilots, he did the only sensible thing: he became one. Within months, he was promoted to foreman, then to supervisor, and within three years to Director of Service for the largest earthmoving company on the Slope, responsible for some 1,500 pieces of heavy equipment. Another education in leadership and human performance, this time with considerably larger engines.</p>
+      <p>Then, discovering that Caterpillar mechanics on the North Slope earned far more than pilots, he did the only sensible thing: he became one. Within months, he was promoted to foreman, then to supervisor, and within three years to Director of Service for the largest earthmoving company on the Slope, responsible for a fleet of some 1,500 machines, from bulldozers and cranes to dump trucks and generators. Another education in leadership and human performance, this time with considerably larger engines.</p>
     </div>
   </div>
 </section>
@@ -131,6 +139,12 @@ html:has(:target) { scroll-behavior: auto; }
       <p>Nila then exchanged the Arctic for the scarcely less treacherous world of international business, beginning with aircraft he had helped create. The first, the Spitfire, was entirely his own design: a rugged multi-role craft built for tasks ranging from powerline inspection to crop-spraying. The second, the far more audacious Piranha, he co-designed with Can-Am race-car designer Bill Sadler and flew as its test pilot. He took both to emerging markets, staging live demonstrations and negotiating with executives and government officials across formidable cultural and linguistic divides.</p>
       <p>Those years in international sales and business development eventually led to his appointment as Vice President of Sales for an American aerospace and defense component manufacturer. There, he trained, motivated, and directed a nationwide network of more than 100 sales professionals working through independent manufacturers&rsquo; representative firms. Within eighteen months, the company&rsquo;s annual sales had more than doubled. Later, in telecommunications, he earned a coveted Top Gun award for outstanding sales performance within a company operating across five continents.</p>
       <p>Increasingly, though, what fascinated him was not the product but the people: the links between motivation and performance, persuasion and trust. That fascination became Omnicom Corporate Communications, an enterprise he has now brought home to Sri Lanka.</p>
+      <aside class="name-note" aria-labelledby="name-title">
+        <h3 id="name-title">What&rsquo;s in a Name?</h3>
+        <p>The name was conceived on a long, dark Alaskan winter night in 1982, during an overnight layover at a remote camp on the North Slope. Nila, then a pilot, was contemplating an unconventional company rooted in human communication. Writing, narration, and radio and video broadcasting led the way; personnel training and coaching, conceived alongside them, came into their own later, with the benefit of maturity and worldly experience.</p>
+        <p>Inspiration came from an unlikely source: VOR (VHF Omnidirectional Range), a radio navigation system familiar to virtually every pilot. He took &ldquo;Omni&rdquo; from omnidirectional and &ldquo;Com&rdquo; from communications. The resulting name captured his vision of a firm approaching its craft from every direction. A year later, he established Omnicom in Sri Lanka.</p>
+        <p>The name has traveled almost as far as its founder.</p>
+      </aside>
     </div>
   </div>
 </section>
@@ -149,10 +163,15 @@ html:has(:target) { scroll-behavior: auto; }
         <p class="voice-note">Radio commercials and a reading from Kahlil Gibran&rsquo;s <cite>The Prophet</cite>.</p>
         <div class="voice-player" data-src="assets/nila-voice-samples.mp3" hidden>
           <button type="button" aria-label="Play the voice samples"><svg class="vp-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9.5-5.5z"/></svg><svg class="vp-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z"/></svg></button>
-          <input type="range" min="0" max="118" step="0.1" value="0" aria-label="Position in the voice samples">
-          <span class="vp-time">0:00 / 1:58</span>
+          <input type="range" min="0" max="90" step="0.1" value="0" aria-label="Position in the voice samples">
+          <span class="vp-time">0:00 / 1:30</span>
         </div>
         <noscript><audio controls preload="none" src="assets/nila-voice-samples.mp3"></audio></noscript>
+      </div>
+      <div class="film-sample">
+        <h3 id="film-title">Seventy Years of Excellence</h3>
+        <p class="voice-note">Narration for the Capital Maharaja Organisation&rsquo;s 70th anniversary film, 2008.</p>
+        <video controls playsinline preload="none" poster="assets/maharaja-70-narration-poster.jpg" width="768" height="576" aria-labelledby="film-title"><source src="assets/maharaja-70-narration.mp4" type="video/mp4"></video>
       </div>
     </div>
   </div>
@@ -228,7 +247,7 @@ html:has(:target) { scroll-behavior: auto; }
   var a = new Audio(); a.preload = 'none'; a.src = p.dataset.src;
   var b = p.querySelector('button'), r = p.querySelector('input'), t = p.querySelector('.vp-time');
   var f = function (x) { x = Math.max(0, Math.floor(x || 0)); return Math.floor(x / 60) + ':' + ('0' + x % 60).slice(-2); };
-  var d = function () { return isFinite(a.duration) ? a.duration : 118; };
+  var d = function () { return isFinite(a.duration) ? a.duration : 89.7; };
   var u = function () { r.max = d(); r.value = a.currentTime; t.textContent = f(a.currentTime) + ' / ' + f(d()); };
   p.hidden = false;
   b.addEventListener('click', function () { a.paused ? a.play() : a.pause(); });
