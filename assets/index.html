@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omnicom | Nila Sagadevan, Human Performance & Development</title>
+<meta name="description" content="Business is, above all, a human endeavour. Workshops and development programmes in communication, rapport and influence, led by Nila Sagadevan.">
+<meta property="og:title" content="Omnicom | Nila Sagadevan, Human Performance & Development">
+<meta property="og:description" content="Business is, above all, a human endeavour. Workshops and development programmes in communication, rapport and influence, led by Nila Sagadevan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.omnicom.lk/">
+<meta property="og:image" content="https://www.omnicom.lk/assets/omnicom-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#191D34">
+<link rel="canonical" href="https://www.omnicom.lk/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=gambetta@400,500,400i&f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+/* Home page hero: slogan-led (self-contained; site.css unchanged) */
+.hero .wrap { grid-template-areas: "brand photo" "body photo"; grid-template-rows: auto 1fr; row-gap: 0; align-items: start; }
+.hero-brand { grid-area: brand; align-self: end; }
+.hero-body { grid-area: body; }
+.hero .portrait { grid-area: photo; align-self: center; }
+.hero-slogan { font-family: var(--font-display); font-weight: 500; font-style: italic; font-size: var(--text-hero); line-height: 1.02; letter-spacing: -0.01em; color: var(--navy); margin: 0 0 1.75rem; max-width: none; }
+.hero-body .rule-red { margin-bottom: 1.5rem; }
+.hero-body h1 { font-size: var(--text-2xl); }
+@media (max-width: 900px) {
+  .hero .wrap { grid-template-areas: "brand" "photo" "body"; grid-template-rows: auto; row-gap: 2rem; }
+  .hero-slogan { margin-bottom: 0; }
+}
+@media (max-width: 640px) { .hero .portrait { order: 0; } }
+@media (min-width: 901px) {
+  .hero { padding-top: clamp(2.5rem, 5vw, 4rem); }
+  .hero-slogan { font-size: clamp(3rem, 1.6rem + 3.6vw, 4.75rem); margin-bottom: 1.5rem; }
+  .hero-body .rule-red { margin-bottom: 1.25rem; }
+  .hero .lede { margin-top: 1.5rem; }
+  .hero .actions { margin-top: 1.75rem; }
+}
+/* Proposition-led hero (Nov 2026): proposition first, signature subordinate, name below the red rule */
+.hero .wrap { grid-template-areas: "brand photo" "body photo" "foot foot"; grid-template-rows: auto 1fr auto; }
+.hero .hero-slogan { font-size: var(--text-xl); color: var(--gold); line-height: 1.2; margin: .6rem 0 1.75rem; }
+.hero-body h1 { font-size: clamp(2.125rem, 1.35rem + 2.5vw, 3.5rem); line-height: 1.1; max-width: 18ch; }
+.hero-offer { margin: 1.25rem 0 0; font-size: var(--text-lg); line-height: 1.55; color: var(--ink-soft); max-width: 40ch; }
+.hero-body .rule-red { margin: 2rem 0 1.25rem; }
+.hero-name { margin: 0; font-family: var(--font-display); font-weight: 500; font-size: var(--text-xl); line-height: 1.1; color: var(--ink); }
+.hero .hero-foot { grid-area: foot; margin: clamp(2.5rem, 5vw, 3.5rem) 0 0; padding-top: clamp(1.75rem, 3vw, 2.25rem); border-top: 1px solid var(--rule); max-width: none; text-align: center; font-size: clamp(1.25rem, 1rem + 0.9vw, 1.75rem); }
+@media (max-width: 900px) {
+  .hero .wrap { grid-template-areas: "brand" "photo" "body" "foot"; }
+  .hero .hero-slogan { margin-bottom: 0; }
+}
+@media (min-width: 901px) {
+  .hero .hero-slogan { font-size: var(--text-xl); margin-bottom: 1.75rem; }
+  .hero-body .rule-red { margin-bottom: 1.25rem; }
+  .hero .hero-foot { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+}
+@media (max-width: 640px) { .hero .hero-foot em { display: block; } .hero .hero-foot { text-wrap: balance; } }
+/* Positioning statement: quiet standalone line in the "unconventional career" section */
+.story .positioning { font-family: var(--font-display); font-style: italic; font-size: clamp(1.3rem, 1.05rem + 0.75vw, 1.625rem); line-height: 1.35; color: var(--navy); margin: 2.25rem 0 0; max-width: 34ch; }
+/* Phones: let the long title line wrap instead of widening the page */
+@media (max-width: 480px) { .hero .roles .nw { white-space: normal; } }
+.hero .speciality .dot { color: var(--red); padding-inline: .15em; font-style: normal; }
+/* Hero closing line: enlarged, two lines */
+.hero .hero-foot { font-size: clamp(1.6rem, 1.2rem + 1.3vw, 2.25rem); line-height: 1.25; }
+.hero .hero-foot em { display: block; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a aria-label='Omnicom, home' class='brand' href='/'><img src="assets/logo.svg" alt="Omnicom" width="172" height="41"></a>
+    <nav class="nav" aria-label="Main">
+      <a aria-current='page' class='nav-home' href='/'>Home</a>
+      <a href='/about'>About</a>
+      <a href='/programmes'>Programmes</a>
+      <a href='/clients'>Clients</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="hero-brand">
+      <span class="kicker">Omnicom Corporate Communications</span>
+      <p class="hero-slogan">Experience Speaks.</p>
+    </div>
+    <div class="hero-body">
+      <h1 id="hero-title">Business is, <span style="white-space:nowrap">above all,</span> <span style="white-space:nowrap">a human endeavour.</span></h1>
+      <p class="hero-offer">Workshops and development programmes designed to strengthen communication, build rapport, inspire confidence, and enhance the performance of your people.</p>
+      <hr class="rule-red">
+      <p class="hero-name">Nila Sagadevan</p>
+      <p class="speciality">Communication <span class="dot" aria-hidden="true">&bull;</span> Rapport <span class="dot" aria-hidden="true">&bull;</span> Influence</p>
+    </div>
+    <figure class="portrait" style="margin:0">
+      <img src="assets/nila-sagadevan.webp" srcset="assets/nila-sagadevan-600.webp 600w, assets/nila-sagadevan.webp 900w" sizes="(max-width: 900px) 90vw, 460px" width="900" height="1230" alt="Nila Sagadevan in a navy double-breasted blazer, standing in his study beside shelves of books and aviation memorabilia" fetchpriority="high">
+    </figure>
+    <p class="lede hero-foot">Forty Countries. Five Decades. <em>A Lifetime of Lessons No Classroom Could Teach.</em></p>
+  </div>
+</section>
+
+<section class="story" aria-labelledby="credential">
+  <div class="wrap">
+    <div>
+      <span class="kicker">An Unconventional Career</span>
+      <h2 id="credential">Experience is the ultimate credential.</h2>
+    </div>
+    <div>
+      <p class="question">What does an aeronautical engineer, pilot in the Alaskan Arctic, international negotiator, broadcaster, and author know about communication and human performance?</p>
+      <p class="answer">Quite a lot, as it turns out.</p>
+      <p>Nila Sagadevan has seldom taken the expected route. Educated in aeronautical engineering rather than business administration, he learned the commercial ropes through sales, public relations, broadcasting, and the unpredictable art of dealing with people.</p>
+      <p>As founder of Omnicom Corporate Communications, he helps people develop their potential—building confidence, strengthening communication, cultivating rapport, and inspiring the attitudes and skills that lead to better performance. His workshops and development programmes draw on many years of training and motivating sales teams and, more recently, hospitality personnel. They are designed for everyone from the kitchen staff to the managing director. He has, at one time or another, stood at both ends of that ladder himself.</p>
+      <p>Omnicom is a boutique consultancy bringing real&#8209;world experience to the human side of business.</p>
+      <p class="positioning">Trainers often draw on stories to illustrate principles. With Nila, the stories came&nbsp;first.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band on-dark" aria-labelledby="homecoming">
+  <div class="wrap">
+    <div>
+      <span class="kicker">A Homecoming. A Different Purpose.</span>
+      <h2 id="homecoming">Back to the land of his birth.</h2>
+    </div>
+    <div>
+      <p class="big">After more than six decades abroad, Nila has come home&#8288;&mdash;&#8288;not to pursue another career, but to share lessons from an extraordinary one.</p>
+      <p>His perspective was forged across diverse cultures, unfamiliar environments, demanding negotiations, and the complexities of human behavior. Today, he offers those hard-won insights to organizations and individuals ready to think differently&#8288;&mdash;&#8288;and act accordingly.</p>
+    </div>
+  </div>
+</section>
+
+<section class="closing" aria-labelledby="advantage">
+  <div class="wrap">
+    <hr class="rule-red">
+    <h2 id="advantage">The experience is his. The advantage could be yours.</h2>
+    <p>What could five decades of experience do for your organization?</p>
+    <div class="actions">
+      <a class='btn btn-solid' href='/programmes'>See the results and programmes</a>
+      <a class="btn btn-line" href="mailto:nila@omnicom.lk"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>Get in touch</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a aria-label='Omnicom, home' class='brand' href='/'><img src="assets/logo-reverse.svg" alt="Omnicom" width="190" height="45"></a>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:nila@omnicom.lk"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>nila@omnicom.lk</a></li>
+          <li><a href="https://wa.me/13103446452" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>+1 310 344 6452 <span class="small">&nbsp;(NILA)</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Profile</h2>
+        <ul>
+          <li><a href="assets/Omnicom-Nila-Sagadevan-Profile.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a1.5 1.5 0 0 0-1.5 1.5v15A1.5 1.5 0 0 0 7 21h10a1.5 1.5 0 0 0 1.5-1.5V7.5Z"/><path d="M14 3v4.5h4.5M12 11v6m-2.5-2.5L12 17l2.5-2.5"/></svg>Download the three-page profile (PDF)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>&copy; 2026 Omnicom Corporate Communications</span>
+      <span>Sri Lanka</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
