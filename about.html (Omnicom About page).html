@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Omnicom, Nila Sagadevan</title>
+<meta name="description" content="About Nila Sagadevan: aeronautical engineer, Arctic pilot, sales leader, broadcaster and author, now bringing five decades of experience home to Sri Lanka through Omnicom Corporate Communications.">
+<meta property="og:title" content="About | Omnicom, Nila Sagadevan">
+<meta property="og:description" content="About Nila Sagadevan: aeronautical engineer, Arctic pilot, sales leader, broadcaster and author, now bringing five decades of experience home to Sri Lanka through Omnicom Corporate Communications.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.omnicom.lk/about.html">
+<meta property="og:image" content="https://www.omnicom.lk/assets/omnicom-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#191D34">
+<link rel="canonical" href="https://www.omnicom.lk/about.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=gambetta@400,500,400i&f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+/* Introduction: one wider, centred text block now that the portrait has moved to the home page */
+.about-intro .wrap { grid-template-columns: 1fr; }
+.about-intro .about-side:empty { display: none; }
+.about-intro .about-body { width: 100%; max-width: 42rem; margin-inline: auto; }
+.about-intro .about-body p, .about-intro .about-body .about-lead { max-width: none; }
+/* Arctic aviator photo beside "The Long Way Round" */
+.arctic-photo { margin-top: clamp(1.75rem, 3vw, 2.5rem); }
+.arctic-photo figcaption { margin-top: 1rem; font-family: var(--font-display); font-style: italic; font-size: var(--text-sm); line-height: 1.45; color: var(--ink-soft); max-width: 30ch; }
+@media (max-width: 860px) { .arctic-photo { margin-top: 1.25rem; margin-bottom: .75rem; } }
+/* Piranha and 1989 headshot beside "Trading Wings for Words" and "Meanwhile, in Front of a Camera" */
+.piranha-photo, .headshot-photo { margin-top: clamp(1.75rem, 3vw, 2.5rem); }
+.piranha-photo img, .headshot-photo img { aspect-ratio: auto; height: auto; }
+.piranha-photo figcaption, .headshot-photo figcaption { margin-top: 1rem; font-family: var(--font-display); font-style: italic; font-size: var(--text-sm); line-height: 1.45; color: var(--ink-soft); max-width: 30ch; }
+@media (max-width: 860px) { .piranha-photo, .headshot-photo { margin-top: 1.25rem; margin-bottom: .75rem; } }
+.story-link a { font-family: var(--font-display); font-style: italic; font-size: var(--text-lg); color: var(--red); text-decoration: none; border-bottom: 1px solid currentColor; }
+.story-link { margin-top: -.25rem; }
+#long-way { scroll-margin-top: 6.5rem; }
+/* Arriving from the story page (about.html#long-way): jump straight to the heading; smooth scrolling can cancel the jump on page load */
+html:has(:target) { scroll-behavior: auto; }
+/* Voice sample beneath "Meanwhile, in Front of a Camera" */
+.voice-sample { margin-top: clamp(1.75rem, 3vw, 2.25rem); padding-top: clamp(1.5rem, 2.5vw, 1.75rem); border-top: 1px solid var(--rule); max-width: 34rem; }
+.voice-sample h3 { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: var(--text-lg); line-height: 1.3; color: var(--red); margin: 0 0 .35rem; }
+.voice-sample .voice-note { font-size: var(--text-sm); color: var(--ink-soft); margin: 0 0 1rem; }
+.voice-player { display: flex; align-items: center; gap: .9rem; }
+.voice-player button { flex: none; width: 2.75rem; height: 2.75rem; border-radius: 50%; border: 0; background: var(--navy); color: var(--paper); display: grid; place-items: center; cursor: pointer; padding: 0; }
+.voice-player button:hover { background: var(--red); }
+.voice-player button:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+.voice-player button svg { width: 1rem; height: 1rem; fill: currentColor; }
+.voice-player .vp-pause { display: none; }
+.voice-player.is-playing .vp-play { display: none; }
+.voice-player.is-playing .vp-pause { display: block; }
+.voice-player input[type=range] { flex: 1; min-width: 0; height: 2px; accent-color: var(--navy); cursor: pointer; }
+.voice-player .vp-time { flex: none; font-size: var(--text-xs); color: var(--ink-soft); font-variant-numeric: tabular-nums; min-width: 5.5em; text-align: right; }
+.voice-sample noscript audio { width: 100%; }
+/* "What's in a Name?" aside beneath "Trading Wings for Words" */
+.name-note { margin-top: clamp(1.75rem, 3vw, 2.25rem); padding-top: clamp(1.5rem, 2.5vw, 1.75rem); border-top: 1px solid var(--rule); }
+.name-note h3 { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: var(--text-lg); line-height: 1.3; color: var(--red); margin: 0 0 .6rem; }
+/* Narration film beneath the voice sample */
+.film-sample { margin-top: clamp(1.75rem, 3vw, 2.25rem); padding-top: clamp(1.5rem, 2.5vw, 1.75rem); border-top: 1px solid var(--rule); max-width: 34rem; }
+.film-sample h3 { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: var(--text-lg); line-height: 1.3; color: var(--red); margin: 0 0 .35rem; }
+.film-sample .voice-note { font-size: var(--text-sm); color: var(--ink-soft); margin: 0 0 1rem; }
+.film-sample video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; background: #000; border-radius: 2px; }
+/* Writing sample beneath "The Written Word", matching the voice sample above */
+.writing-sample { margin-top: clamp(1.75rem, 3vw, 2.25rem); padding-top: clamp(1.5rem, 2.5vw, 1.75rem); border-top: 1px solid var(--rule); max-width: 34rem; }
+.writing-sample h3 { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: var(--text-lg); line-height: 1.3; color: var(--red); margin: 0 0 .35rem; }
+.writing-sample .voice-note { font-size: var(--text-sm); color: var(--ink-soft); margin: 0 0 .9rem; }
+.writing-sample .read-essay a { font-family: var(--font-display); font-style: italic; font-size: var(--text-lg); color: var(--navy); text-decoration: none; border-bottom: 1px solid currentColor; }
+.writing-sample .read-essay a:hover { color: var(--red); }
+#written { scroll-margin-top: 6.5rem; }
+.writing-sample .ws-row { display: flex; gap: clamp(1rem, 3vw, 1.5rem); align-items: center; }
+.writing-sample .ws-cover { flex: none; width: clamp(8rem, 30vw, 13rem); display: block; }
+.writing-sample .ws-cover img { width: 100%; height: auto; display: block; box-shadow: 0 1px 2px rgba(25,29,52,.10), 0 10px 28px -12px rgba(25,29,52,.35); }
+.writing-sample .ws-text p:last-child { margin-bottom: 0; }
+@media (max-width: 560px) { .writing-sample .ws-row { flex-direction: column; align-items: flex-start; } .writing-sample .ws-cover { width: 13rem; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a aria-label='Omnicom, home' class='brand' href='/'><img src="assets/logo.svg" alt="Omnicom" width="172" height="41"></a>
+    <nav class="nav" aria-label="Main">
+      <a class='nav-home' href='/'>Home</a>
+      <a aria-current='page' href='/about'>About</a>
+      <a href='/programmes'>Programmes</a>
+      <a href='/clients'>Clients</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrap">
+    <span class="kicker">About</span>
+    <h1 id="page-title" class="wide">About Nila Sagadevan</h1>
+    <p>From Cockpits to Negotiating Tables. And Quite a Few Detours Along the Way.</p>
+  </div>
+</section>
+
+<article class="about">
+
+<section class="about-sec about-intro" aria-label="Introduction">
+  <div class="wrap">
+    <div class="about-side" aria-hidden="true"></div>
+    <div class="about-body">
+      <p class="about-lead">Nila Sagadevan has never been particularly good at following a conventional career path. Fortunately, that has proved to be one of his greatest assets.</p>
+      <p>An aeronautical engineer by education, a commercial pilot by training, and a communicator by inclination, he has spent more than five decades pursuing an unlikely assortment of professions across more than forty countries. He has designed and test-flown aircraft, negotiated multimillion-dollar contracts, built international markets, trained sales organizations, appeared in American national television commercials, hosted syndicated radio programs, and authored books and award-winning essays.</p>
+      <p class="aside">Not necessarily in that order.</p>
+      <p>The common thread? People. What motivates them, what frightens them, what persuades them&#8288;&mdash;&#8288;and why even the most intelligent among us sometimes behave in spectacularly irrational ways.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about-sec" aria-labelledby="long-way">
+  <div class="wrap">
+    <div class="about-side">
+      <h2 id="long-way">The Long Way Round</h2>
+      <figure class="about-photo arctic-photo"><img src="assets/nila-arctic-aviator-600.webp" srcset="assets/nila-arctic-aviator-600.webp 600w, assets/nila-arctic-aviator.webp 900w" sizes="(max-width: 860px) 260px, 340px" width="600" height="753" loading="lazy" decoding="async" alt="A young Nila Sagadevan in a parka, standing in the snow in front of the nose of a commercial transport aircraft in Alaska"><figcaption>An earlier professional life: commercial aviation in the Alaskan Arctic, 1976.</figcaption></figure>
+    </div>
+    <div class="about-body">
+      <p>After earning a degree in aeronautical engineering in Scotland and qualifying as a commercial pilot, Nila emigrated to the United States in 1972, determined to fulfill a boyhood dream of becoming an Arctic aviator. Shortly after he arrived in New York, an enterprising pickpocket relieved him of nearly all his money, leaving him with a minor logistical problem: how to reach Alaska. His solution? Hitchhike west, accept the kindness of strangers, and find passage north by sea. The sea had other plans. Four months of engineering luxury yachts in Marina del Rey by day and tending bar aboard them by night for extravagant tips bought him a Land Rover, which he drove solo from Mexico to Alaska.</p>
+      <p class="story-link"><a href="story.html">Read the story behind the philosophy&nbsp;&rarr;</a></p>
+      <p>Alaska became home for the next fifteen years. He flew commercial transport aircraft in some of the world&rsquo;s most unforgiving weather, almost exclusively north of the Arctic Circle, where judgment, discipline, and calm under pressure were not merely desirable personality traits&#8288;&mdash;&#8288;they were survival skills.</p>
+      <p>Then, discovering that Caterpillar mechanics on the North Slope earned far more than pilots, he did the only sensible thing: he became one. Within months, he was promoted to foreman, then to supervisor, and within three years to Director of Service for the largest earthmoving company on the Slope, responsible for a fleet of some 1,500 machines, from bulldozers and cranes to dump trucks and generators. Another education in leadership and human performance, this time with considerably larger engines.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about-sec" aria-labelledby="wings">
+  <div class="wrap">
+    <div class="about-side">
+      <h2 id="wings">Trading Wings for Words</h2>
+      <figure class="about-photo piranha-photo"><img src="assets/piranha-600.webp" srcset="assets/piranha-600.webp 600w, assets/piranha.webp 1200w" sizes="(max-width: 860px) 260px, 340px" width="600" height="314" loading="lazy" decoding="async" alt="The Piranha, a red single-seat light aircraft with a pusher propeller and twin tail booms, in flight above the clouds"><figcaption>The Piranha &ndash; 1986.</figcaption></figure>
+    </div>
+    <div class="about-body">
+      <p>Nila then exchanged the Arctic for the scarcely less treacherous world of international business, beginning with aircraft he had helped create. The first, the Spitfire, was entirely his own design: a rugged multi-role craft built for tasks ranging from powerline inspection to crop-spraying. The second, the far more audacious Piranha, he co-designed with Can-Am race-car designer Bill Sadler and flew as its test pilot. He took both to emerging markets, staging live demonstrations and negotiating with executives and government officials across formidable cultural and linguistic divides.</p>
+      <p>Those years in international sales and business development eventually led to his appointment as Vice President of Sales for an American aerospace and defense component manufacturer. There, he trained, motivated, and directed a nationwide network of more than 100 sales professionals working through independent manufacturers&rsquo; representative firms. Within eighteen months, the company&rsquo;s annual sales had more than doubled. Later, in telecommunications, he earned a coveted Top Gun award for outstanding sales performance within a company operating across five continents.</p>
+      <p>Increasingly, though, what fascinated him was not the product but the people: the links between motivation and performance, persuasion and trust. That fascination became Omnicom Corporate Communications, an enterprise he has now brought home to Sri Lanka.</p>
+      <aside class="name-note" aria-labelledby="name-title">
+        <h3 id="name-title">What&rsquo;s in a Name?</h3>
+        <p>The name was conceived on a long, dark Alaskan winter night in 1982, during an overnight layover at a remote camp on the North Slope. Nila, then a pilot, was contemplating an unconventional company rooted in human communication. Writing, narration, and radio and video broadcasting led the way; personnel training and coaching, conceived alongside them, came into their own later, with the benefit of maturity and worldly experience.</p>
+        <p>Inspiration for the name came from an unlikely source: VOR (VHF Omnidirectional Range), a radio navigation system familiar to virtually every pilot. He took &ldquo;Omni&rdquo; from omnidirectional and &ldquo;Com&rdquo; from communications. The result captured his vision of a firm approaching its craft from every direction. In 1983, he formally registered Omnicom Corporate Communications (Pvt)&nbsp;Ltd in Sri Lanka.</p>
+        <p>The name has traveled almost as far as its founder.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="about-sec" aria-labelledby="camera">
+  <div class="wrap">
+    <div class="about-side">
+      <h2 id="camera">Meanwhile, in Front of a Camera&hellip;</h2>
+      <figure class="about-photo headshot-photo"><img src="assets/nila-sag-headshot-1989-600.webp" srcset="assets/nila-sag-headshot-1989-600.webp 600w, assets/nila-sag-headshot-1989.webp 900w" sizes="(max-width: 860px) 260px, 340px" width="600" height="822" loading="lazy" decoding="async" alt="Black-and-white studio headshot of Nila Sagadevan in a dark suit and striped tie, with his name and the Burkett Talent Agency printed beneath"><figcaption>The obligatory Hollywood headshot, 1989.</figcaption></figure>
+    </div>
+    <div class="about-body">
+      <p>As if all that weren&rsquo;t enough, Nila joined the Screen Actors Guild in 1989, appeared in national television commercials for Nasdaq and Travelodge, and voiced narrations for clients ranging from BMW to the International Red Cross. He also produced and hosted <cite>The Open Mind</cite>, a syndicated radio program exploring declassified government documents on unexplained aerial phenomena reported by military pilots and astronauts. Two decades later came <cite>Beyond With Nila</cite>, an interview-based program featuring an eclectic cast of guests exploring subjects ranging from the mysteries of human consciousness to the more perplexing questions of science, history, and the human condition.</p>
+      <p>For someone trained in airflow over wings, quite a departure. Or perhaps not. Both aviation and communication demand a keen understanding of what happens when things don&rsquo;t behave as expected.</p>
+      <div class="voice-sample">
+        <h3 id="voice-title">In His Own Voice</h3>
+        <p class="voice-note">Radio commercials and a reading from Kahlil Gibran&rsquo;s <cite>The Prophet</cite>.</p>
+        <div class="voice-player" data-src="assets/nila-voice-samples.mp3" hidden>
+          <button type="button" aria-label="Play the voice samples"><svg class="vp-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9.5-5.5z"/></svg><svg class="vp-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z"/></svg></button>
+          <input type="range" min="0" max="90" step="0.1" value="0" aria-label="Position in the voice samples">
+          <span class="vp-time">0:00 / 1:30</span>
+        </div>
+        <noscript><audio controls preload="none" src="assets/nila-voice-samples.mp3"></audio></noscript>
+      </div>
+      <div class="film-sample">
+        <h3 id="film-title">Seventy Years of Excellence</h3>
+        <p class="voice-note">Narration for the Capital Maharaja Organisation&rsquo;s 70th anniversary film, 2008.</p>
+        <video controls playsinline preload="none" poster="assets/maharaja-70-narration-poster.jpg" width="768" height="576" aria-labelledby="film-title"><source src="assets/maharaja-70-narration.mp4" type="video/mp4"></video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about-sec" aria-labelledby="written">
+  <div class="wrap">
+    <div class="about-side"><h2 id="written">The Written Word</h2></div>
+    <div class="about-body">
+      <p>His essay <cite>Melanin Won&rsquo;t Melt</cite>, a reflection on racism in America, won first prize in the Drexel National Essay Competition. His first book, <cite>Warpaint of the Gods</cite> (2004), on belief and religious intolerance, led to an invitation to address a United Nations conference in Prague. His approach to writing, as to most things: question assumptions and never confuse widespread agreement with demonstrable truth.</p>
+      <div class="writing-sample">
+        <div class="ws-row">
+          <a class="ws-cover" href="kandyan-le-mans.html" tabindex="-1" aria-hidden="true"><img src="assets/returning-to-kandy-cover-480.webp" srcset="assets/returning-to-kandy-cover-480.webp 480w, assets/returning-to-kandy-cover-960.webp 960w" sizes="208px" width="480" height="492" alt="" loading="lazy"></a>
+          <div class="ws-text">
+            <h3>In His Own Words</h3>
+            <p class="voice-note">The opening essay from <cite>Returning to Kandy</cite>, a collection of nine essays.</p>
+            <p class="read-essay"><a href="kandyan-le-mans.html">Read &ldquo;The Kandyan Le Mans&rdquo;&nbsp;&rarr;</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band on-dark about-band" aria-labelledby="speaks">
+  <div class="wrap">
+    <div><h2 id="speaks">Experience Speaks.</h2></div>
+    <div>
+      <p>Today, Nila devotes this unusual wealth of experience to developing people. He believes that competence cannot be manufactured through slogans, that confidence must be earned through action, and that lasting motivation begins with an individual&rsquo;s own desire to improve. So rather than textbook theory, he offers lessons learned in demanding, sometimes hazardous, and frequently unpredictable places.</p>
+      <p>A few good stories and a healthy dose of irreverent humor are virtually guaranteed. But the real objective is to leave people seeing themselves, their colleagues, and what they might be capable of achieving in a new light.</p>
+      <p class="big">His purpose now is simple: to put those lessons to work for others.</p>
+      <p class="kicker-line">He has, after all, accumulated rather a lot of them.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="mailto:nila@omnicom.lk"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>Email Nila</a>
+        <a class="btn btn-line" href="https://wa.me/13103446452" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</article>
+
+</main>
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a aria-label='Omnicom, home' class='brand' href='/'><img src="assets/logo-reverse.svg" alt="Omnicom" width="190" height="45"></a>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:nila@omnicom.lk"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>nila@omnicom.lk</a></li>
+          <li><a href="https://wa.me/13103446452" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>+1 310 344 6452 <span class="small">&nbsp;(NILA)</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Profile</h2>
+        <ul>
+          <li><a href="assets/Omnicom-Nila-Sagadevan-Profile.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a1.5 1.5 0 0 0-1.5 1.5v15A1.5 1.5 0 0 0 7 21h10a1.5 1.5 0 0 0 1.5-1.5V7.5Z"/><path d="M14 3v4.5h4.5M12 11v6m-2.5-2.5L12 17l2.5-2.5"/></svg>Download the three-page profile (PDF)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>&copy; 2026 Omnicom Corporate Communications</span>
+      <span>Sri Lanka</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var p = document.querySelector('.voice-player'); if (!p) return;
+  var a = new Audio(); a.preload = 'none'; a.src = p.dataset.src;
+  var b = p.querySelector('button'), r = p.querySelector('input'), t = p.querySelector('.vp-time');
+  var f = function (x) { x = Math.max(0, Math.floor(x || 0)); return Math.floor(x / 60) + ':' + ('0' + x % 60).slice(-2); };
+  var d = function () { return isFinite(a.duration) ? a.duration : 89.7; };
+  var u = function () { r.max = d(); r.value = a.currentTime; t.textContent = f(a.currentTime) + ' / ' + f(d()); };
+  p.hidden = false;
+  b.addEventListener('click', function () { a.paused ? a.play() : a.pause(); });
+  a.addEventListener('play', function () { p.classList.add('is-playing'); b.setAttribute('aria-label', 'Pause the voice samples'); });
+  a.addEventListener('pause', function () { p.classList.remove('is-playing'); b.setAttribute('aria-label', 'Play the voice samples'); });
+  a.addEventListener('timeupdate', u); a.addEventListener('loadedmetadata', u);
+  a.addEventListener('ended', function () { a.currentTime = 0; u(); });
+  r.addEventListener('input', function () { a.currentTime = +r.value; u(); });
+})();
+</script>
+</body>
+</html>
